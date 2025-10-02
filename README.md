@@ -4,9 +4,11 @@
 
 ![alt text](image.png)
 
-## Enlace al repositorio de GitHub:
+## Enlace al repositorio de GitHub: Descargue el .zip desde allí.
 
+![alt text](image-1.png)
 
+[Esto es el repositorio de GitHub https://github.com/davidmanueldev/avatar-sencillo-laboratorio-dispositivos-m-viles](https://github.com/davidmanueldev/avatar-sencillo-laboratorio-dispositivos-m-viles)
 
 
 ## Capturas de Pantalla
